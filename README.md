@@ -5,7 +5,6 @@
 
 <p align="center">
   <a href="https://rozgarjobs.in">rozgarjobs.in</a> &nbsp;·&nbsp;
-  <a href="https://abbhishek5228.netlify.app">Portfolio</a> &nbsp;·&nbsp;
   <a href="mailto:abbhishek5228@gmail.com">abbhishek5228@gmail.com</a> &nbsp;·&nbsp;
   Bengaluru, India
 </p>
@@ -52,14 +51,14 @@ I like products that are simple to use and honest about what they do, code that 
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/3-stats.svg" />
-    <img src="profile-summary-card-output/github/3-stats.svg" height="170" alt="GitHub stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/2-most-commit-language.svg" />
-    <img src="profile-summary-card-output/github/2-most-commit-language.svg" height="170" alt="Languages I commit in most" />
-  </picture>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhishek5228&theme=github" width="100%" alt="GitHub profile details" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abhishek5228&theme=github" height="170" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abhishek5228&theme=github" height="170" alt="Languages I commit in most" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=abhishek5228&theme=default&hide_border=true&background=fbf6ee&ring=e46a1f&fire=e46a1f&currStreakLabel=c2571a" height="160" alt="Commit streak" />
 </p>
 
 ---
