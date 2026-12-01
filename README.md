@@ -7,10 +7,10 @@
 
 <p>
 <a href="https://rozgarjobs.in"><img src="https://img.shields.io/badge/Rozgar-rozgarjobs.in-ff6b1a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Rozgar" /></a>
-<a href="https://abbhishek5228.netlify.app"><img src="https://img.shields.io/badge/Portfolio-abbhishek5228.netlify.app-0f172a?style=for-the-badge&logo=netlify&logoColor=00C7B7" alt="Portfolio" /></a>
+
 <a href="mailto:abbhishek5228@gmail.com"><img src="https://img.shields.io/badge/Email-abbhishek5228%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://img.shields.io/badge/Based%20in-Bengaluru%2C%20India-22c55e?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bengaluru, India" />
-<img src="https://komarev.com/ghpvc/?username=abbhishek5228&style=for-the-badge&color=ff6b1a&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=abhishek5228&style=for-the-badge&color=ff6b1a&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 </div>
