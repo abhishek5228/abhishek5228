@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" role="img" aria-labelledby="t">
+  <title id="t">Abhishek Kumar · Software Engineer based in Bengaluru · Founder of rozgarjobs.in</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7efe3"/><stop offset="1" stop-color="#f1e4d1"/>
+    </linearGradient>
+    <style>
+      .ink{stroke:#2b2622;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+      .t1{font:800 46px 'Trebuchet MS','Segoe UI',Arial,sans-serif;fill:#2b2622}
+      .t2{font:600 20px 'Trebuchet MS','Segoe UI',Arial,sans-serif;fill:#6b5f55}
+      .t3{font:700 15px 'Trebuchet MS','Segoe UI',Arial,sans-serif;fill:#c2571a;letter-spacing:2px}
+      .chip{font:700 15px 'Trebuchet MS','Segoe UI',Arial,sans-serif;fill:#2b2622}
+    </style>
+  </defs>
+  <rect width="1000" height="380" rx="28" fill="url(#sky)"/>
+  <g fill="#e6d5bd">
+    <rect x="560" y="150" width="46" height="150" rx="4"/><rect x="612" y="118" width="38" height="182" rx="4"/>
+    <rect x="656" y="170" width="54" height="130" rx="4"/><rect x="716" y="96" width="34" height="204" rx="4"/>
+    <rect x="756" y="140" width="60" height="160" rx="4"/><rect x="822" y="176" width="44" height="124" rx="4"/>
+    <rect x="872" y="128" width="40" height="172" rx="4"/><rect x="918" y="186" width="50" height="114" rx="4"/>
+  </g>
+  <g fill="#f7efe3"><rect x="620" y="132" width="8" height="10"/><rect x="634" y="132" width="8" height="10"/><rect x="724" y="112" width="8" height="10"/><rect x="736" y="112" width="8" height="10"/><rect x="766" y="156" width="8" height="10"/><rect x="782" y="156" width="8" height="10"/><rect x="880" y="144" width="8" height="10"/><rect x="894" y="144" width="8" height="10"/></g>
+  <circle cx="930" cy="70" r="26" fill="#f4b860"><animate attributeName="r" values="26;28;26" dur="5s" repeatCount="indefinite"/></circle>
+  <g fill="#fffaf2" opacity="0.95">
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;30 0;0 0" dur="16s" repeatCount="indefinite"/>
+      <ellipse cx="640" cy="70" rx="34" ry="14"/><ellipse cx="666" cy="62" rx="22" ry="14"/></g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;-24 0;0 0" dur="20s" repeatCount="indefinite"/>
+      <ellipse cx="820" cy="96" rx="28" ry="11"/><ellipse cx="840" cy="89" rx="18" ry="11"/></g>
+  </g>
+  <rect x="520" y="296" width="470" height="14" rx="7" fill="#c9a77f" class="ink"/>
+  <rect x="560" y="310" width="12" height="54" fill="#b58f66" class="ink"/><rect x="930" y="310" width="12" height="54" fill="#b58f66" class="ink"/>
+  <g>
+    <rect x="700" y="196" width="170" height="104" rx="10" fill="#3a332e" class="ink"/>
+    <rect x="711" y="207" width="148" height="80" rx="5" fill="#fff6ea"/>
+    <text x="785" y="230" text-anchor="middle" font-family="Trebuchet MS,Arial" font-weight="800" font-size="15" fill="#2b2622">rozgar<tspan fill="#e46a1f">.</tspan></text>
+    <rect x="724" y="240" width="122" height="12" rx="4" fill="#f3dcc2"/>
+    <rect x="724" y="258" width="88" height="12" rx="4" fill="#f3dcc2"/>
+    <rect x="818" y="258" width="28" height="12" rx="4" fill="#e46a1f"><animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/></rect>
+    <path d="M688 300 H882 L872 306 H698 Z" fill="#5a4f47" class="ink"/>
+  </g>
+  <g>
+    <rect x="900" y="268" width="30" height="28" rx="5" fill="#fffaf2" class="ink"/>
+    <path d="M930 276 c10 0 10 14 0 14" fill="none" class="ink"/>
+    <g fill="none" stroke="#b9a58f" stroke-width="3" stroke-linecap="round">
+      <path d="M908 260 c-6 -8 6 -12 0 -20"><animate attributeName="opacity" values="0;1;0" dur="2.6s" repeatCount="indefinite"/></path>
+      <path d="M920 258 c-6 -8 6 -12 0 -20"><animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="0.9s" repeatCount="indefinite"/></path>
+    </g>
+  </g>
+  <g>
+    <rect x="590" y="262" width="34" height="34" rx="6" fill="#d98b5f" class="ink"/>
+    <g><animateTransform attributeName="transform" type="rotate" values="-3 607 262;3 607 262;-3 607 262" dur="4s" repeatCount="indefinite"/>
+      <path d="M607 262 C 600 236 584 230 576 222 C 596 222 606 236 607 252" fill="#7fae7a" class="ink"/>
+      <path d="M607 262 C 612 232 628 226 640 216 C 638 238 622 248 609 256" fill="#8fbf86" class="ink"/>
+    </g>
+  </g>
+  <g>
+    <rect x="612" y="196" width="64" height="94" rx="14" fill="#9fb7c9" class="ink"/>
+    <path d="M620 296 C 620 248 640 228 664 228 C 690 228 708 248 708 296 Z" fill="#e46a1f" class="ink"/>
+    <path d="M694 254 C 712 262 724 274 736 282" fill="none" stroke="#2b2622" stroke-width="12" stroke-linecap="round"/>
+    <path d="M694 254 C 712 262 724 274 736 282" fill="none" stroke="#e46a1f" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="740" cy="284" r="7" fill="#e7b48f" class="ink"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0" dur="2.2s" repeatCount="indefinite"/>
+      <circle cx="664" cy="196" r="30" fill="#e7b48f" class="ink"/>
+      <path d="M634 192 C 632 166 650 156 668 158 C 688 158 698 172 694 188 C 684 178 668 176 650 182 C 644 184 638 188 634 192 Z" fill="#2b2622"/>
+      <circle cx="660" cy="200" r="8" fill="#fffaf2" class="ink"/><circle cx="682" cy="200" r="8" fill="#fffaf2" class="ink"/>
+      <path d="M668 200 H674" class="ink"/>
+      <g fill="#2b2622">
+        <ellipse cx="661" cy="200" rx="2.6" ry="2.6"><animate attributeName="ry" values="2.6;2.6;0.3;2.6" keyTimes="0;0.9;0.95;1" dur="4s" repeatCount="indefinite"/></ellipse>
+        <ellipse cx="683" cy="200" rx="2.6" ry="2.6"><animate attributeName="ry" values="2.6;2.6;0.3;2.6" keyTimes="0;0.9;0.95;1" dur="4s" repeatCount="indefinite"/></ellipse>
+      </g>
+      <path d="M666 214 C 670 218 676 218 680 214" fill="none" class="ink"/>
+    </g>
+  </g>
+  <text x="56" y="92" class="t3">HELLO, I'M</text>
+  <text x="54" y="146" class="t1">Abhishek Kumar</text>
+  <text x="56" y="184" class="t2">Software Engineer · based in Bengaluru</text>
+  <g transform="translate(56 214)">
+    <rect width="282" height="40" rx="20" fill="#fffaf2" class="ink"/>
+    <circle cx="22" cy="20" r="7" fill="#e46a1f"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="38" y="26" class="chip">Founder of rozgarjobs.in</text>
+  </g>
+  <g transform="translate(56 268)">
+    <rect width="300" height="40" rx="20" fill="#2b2622"/>
+    <text x="20" y="26" font-family="Trebuchet MS,Arial" font-weight="700" font-size="15" fill="#f7efe3">🏆 1st Prize · HireDoor Hackathon</text>
+  </g>
+</svg>
