@@ -13,7 +13,7 @@
 
 ### A little about me
 
-I'm a software engineer in Bengaluru. I started on backend systems at **Fidelity Investments** (Java, Spring Boot, Kafka), and today I spend my days building **[Rozgar](https://rozgarjobs.in)**, a job platform that helps freshers in India find real jobs and get hired.
+I'm a software engineer in Bengaluru. I spend my weekend building **[Rozgar](https://rozgarjobs.in)**, a job platform that helps freshers in India find real jobs and get hired.
 
 I like products that are simple to use and honest about what they do, code that is easy to read, and shipping things people actually use.
 
